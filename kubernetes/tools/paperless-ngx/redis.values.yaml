@@ -1,6 +1,6 @@
 image:
   repository: "redis"
-  tag: "8.12.0@sha256:0b0065bf70f1493580c1dffe6963091716da3731b8e0ba7821d4c7e357156ae2"
+  tag: "8.12.0@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed"
 
 ports:
   - name: main
