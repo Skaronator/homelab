@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/lidarr"
-  tag: "3.1.6.5079-r6@sha256:4447e428e18d2048d5cb355b4e0e680c3e9d678b492fd59814f7b78de7ec75d1"
+  tag: "3.1.6.5079-r7@sha256:97faa7998cbc9d07b7a87c19a4efc35b8720a81f0dbf5f65cfdfa30dc3726b26"
 
 ports:
   - name: main
