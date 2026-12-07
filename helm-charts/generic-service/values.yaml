@@ -152,7 +152,7 @@ database:
   mariadb:
     image:
       repository: mariadb
-      tag: "12.3.4@sha256:7a6c5d2070f93bb2b233ca818e46dc5ae2f25dd655f794e5216e36dba2d114a3"
+      tag: "12.3.4@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba"
     backup:
       schedule: "0 4 * * *"
       image:
