@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/skaronator/cmst-dl"
-  tag: "1.12.0@sha256:1c435be1fa4853f994e38ab979337c8fd1fa5c0c50e5fa0ae122c553b48ec51d"
+  tag: "1.12.1@sha256:c07a3161546797d81120889bc5946959a3a435a91e0436dfec898f6dcbe15536"
 
 securityContext:
   runAsUser: 5000
