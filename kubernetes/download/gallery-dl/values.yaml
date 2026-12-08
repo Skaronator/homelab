@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/gallery-dl"
-  tag: "1.32.22@sha256:a23854546bf2913ccd8c9d7d155c01889a12adb2abf9d5e334bf5d0f76f605da"
+  tag: "1.32.22-r1@sha256:9ba84d64e1b4b672c03c80e03ebbeaaa57a6ad91fad4389aea0f07bad08fc8fe"
 
 schedule: "0 2 * * *"
 
