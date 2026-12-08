@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/prowlarr"
-  tag: "3.1.0.5799-r3@sha256:20f93c3cb190cfe6e97118fff16aefe11ce1f4ac5ff8794e2750ff3088d25f1c"
+  tag: "3.1.0.5799-r4@sha256:933d93cb6c0f0e204db6a6bdd9e9033432061ccbb126faaab6c4392c36a7ac9a"
 
 ports:
   - name: main
