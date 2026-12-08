@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/flexget/flexget"
-  tag: "3.22.18@sha256:11e2d9de670f3173e97085722b61e6c0207971d6f381faf7e1ee3da2bd82a43c"
+  tag: "3.22.19@sha256:af00b9ddb03dc21cc94114c163c7cd6846441423506cd30e1da1ce171863d1ed"
 
 ports:
   - name: main
