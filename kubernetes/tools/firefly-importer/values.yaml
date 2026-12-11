@@ -1,6 +1,6 @@
 image:
   repository: "fireflyiii/data-importer"
-  tag: "version-2.3.11@sha256:cdddb578a6ac75a0c93f23cc6278cfbf2a4bdba3fc0edb3a47346a16f46000d9"
+  tag: "version-2.3.12@sha256:a63769142257d4a49b6f94e8bd283e836dbc91c5b5d7847b67b1166d7f815da7"
 
 ports:
   - name: main
