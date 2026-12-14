@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/sonarr"
-  tag: "4.0.20.3014-r27@sha256:0aa37c5ee5290104e702e11f346f76dabf5329779a2e032730de1e9639363a80"
+  tag: "4.0.20.3014-r28@sha256:c9390cd10bd132cb2ad20e329ea2861d677bf03e751f61fecee1c14a93d24e5d"
 
 ports:
   - name: main
