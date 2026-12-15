@@ -41,6 +41,7 @@ configMaps:
           quality_profiles:
             - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6 # [German] Remux + WEB 2160p
               name: main
+              min_format_score: 10000
               upgrade:
                 allowed: true
                 until_quality: Remux-2160p
