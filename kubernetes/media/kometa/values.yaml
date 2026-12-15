@@ -13,11 +13,7 @@ envs:
 secretEnvs:
   - KOMETA_SECRET_PLEX_TOKEN: AgCxAvbTaFgx8ahQdVnjBxAIPbphMeiBg51hhfy+paHMlOWZeUt8amtM2IWYJchm5fdOaQFWr2qW4zlGxyguHr6BagtNFCsUsQC/bsW5Vqdika2rSzTbA565sRKhzwR38IA/8FISiGmSa6nqZihRhw16+VUcWYJw6FkKDuL/GFXnCw1aLFmCTJ7XdZ85SKAogu81+zxYv0bYHvqMhHkROdD2zM1t3lmfATlZcimT7ZEyUuK0RWnle4V2EvXlpn69ytuUN4evsv9lRco5/JaDPxyvvsVKcgUfbEeVAJ1DXFA11rf2Q1M721kUP96QBp40F0SofLl1qoWZuXAofxSOqn/8HqbJtz4yrVIK9rP+rqdMKW+8KLfO688UU7NPSSfVVKWh/VhRyr+8XF/DZVChwxBvzx2zLjnQuoRg6pw00JPSvv2vIq8cvpH4og97nk04Q+icbRk2B9KblcQ/IlIdptqqUcKUHkC2LEiFI9M4zvcP/1cTDE0puyCY2fOXY575erJYyse2T5ghCH5eqXKxD49hq1MN0YR+ot5kn5Q6Zmv43kThaGjVXWSQbk/ACHeOHFOA+Hn/gjG5WfqeTCrsZu90w4HXmmIaC75iYFRymS6fsyvnnNOcADzVpFttg9d0c3Pos3Tg2MgPPG3wa+dj50rouSD/+OG4fJNnNA4zI2EOHgl72kRLtgwrSDLPPConIaYJbICizQrAUGHPPhzETwx6U5BMoA==
   - KOMETA_SECRET_TMDB_API_KEY: AgBoSroEUo97+DHbaYdw5h7oySTOVJtVcXWoIuf7OvkMHNWu0o/0ch+6zjIjjjgYnLl05x+N1v9t364PflZPa9/HI8xbzCqBKQ/3+SajreXjZq/jKQGbCPdAdAPedU+4+wl3+zBmUKREH+FSNWw4ycqbPa143QYtY0SqXGHT6MIB+zlsCopFi3o1X+O0QMsh66tJl7lexVQPRGEHPcLAVXDdQd0orugB+Px+yWQMtnvt9E258M7pESCL1Y65u+uLnYgfT2oyMvrQZHtWXI+Miutr+BlAJJ0dr0rNTRQ/cTAhl44y6PPnoPnZB2/+dRdrMg3D9yCdOvoEiuQaDUeyvm6VewIr+tu2iQtOfbZxWhbxa1t0TtI18nmh5Bwqr9b22QX6UxUrpxnGX36RvT3ZZyAqRmRp6qUhUzA3Nw17oTrmBTBHyAER0Y8ELfxX+bvW4FGzO+EdSZy8E1WZVWpmaXRRpOZ8SeVoq8oko1iiVbiQuTu53vfduLImqCkupGsSgBthf+gOM5gX2AaPoZpslK1HpHqLzmW/3wSzH+Mw9KgdPeXaJ0BMyMEbVArpXD/DPuQqJ5tn8cjX44hTf/ryZMsJY7y0WMDXpUbYiD3G22vtcs+8yyleFRy76oQ5AnT9PxIj7nQ3CCKk0Zcfx5PK/xY0dTaJS63luGQSZEo68s75lWojqRzMZvBflADlqKx4wMDGJuads7oJBZvifoLQ0lZfU5E5qQKRnlbjhzFoMfQ+EA==
-  # TODO: Fix trakt tokens
-  - KOMETA_SECRET_TRAKT_CLIENT_ID: AgCZvuTtU8QnU6Srv0dK6u/CxxEZ8EFDo6yu9bsJ7W4tnJL0znAorHUWn+X8lnAd3/QmzTzsRdC8YNogFldvtF1THRVU4hmkKUVQ2bH/gi4JQos1GgbH2wIJOq6keiG3/u9YjrczHAnqANKfBEJYZjCHu9Oy093XJ8GP/aNbJuz6Xw2E4n/aAwwIgN4k7o5dpLHYGHYwfRUDK6h+2dpSjnVSLGTPnvhpmTlmyTjYZmHufxrpN+MonK3GN9aFnSWgBNJK4hi1EbueXZqwEzm/aLUeDHUKpNGGcEEarhSAo97mL0IGxvn7/H5WvvJtf9L4bS7ktKquTePHo6uGYnZx8LBjdRslyPQPbXlOg5Nr/gJvDg+jZ7i8Co6hnjej0L9gznZVpBj4s5CowbwRxX5sACf3eUK3mRx4fEenJrQx9oYs557OkvWyNEtfPAbj6g0i2vUnzU2D8LJXeDmAYEcm1cccHMiNZLtCHWFeysmHwyYD/Gd/Ij8HW6LSp1owQYbVw4tHDgUBBfRC3FH6rIdiw8bBCBF1+stimm/Skx8PaTaOP1gIJ9CvKGXHlpHhgymAmtEhBdp8x1TzbRVx4ucMdX3mS1zGh8bYX1Afyj53IeFrA0tTFHkdZIFasx+1j3GX5L6ivHdplI6Avni8Orhy8Wc1JSsSW3hE20Y3r2EKuFkaFBGneP3BM3oJ42eV/ZdxpK3eunVyF/QIHk4yQUL/fZXL0/gyzRd6/JL+N2pHnCD7RyFWNtECoqL/1SNkPbQHLIOZhpK1pjK4SORwsXwmg+22
-  - KOMETA_SECRET_TRAKT_CLIENT_SECRET: AgBBrXBzPIMN+/WxcDcfYORlMHzjHNx2xKbHJL3ABOpLWaAdnon0mNZA/SxlpCogXcHUrMcAfekTOkGPczURa6YF3TJhVaYqL3EzYGw587wQC3YRGm+k9gGs6hU8ftrmoqucGGRhUBkKInIiWtC2WjWzMTCkSi657tVkOlPznlSyBd+3HNjb6LDsC2nxJiy9f9V8e2sJUEjRghL6P6YEKvgH0/UIHxcZlQJnEDKOs27xKLYzxJvnw26ob8A3v3WmDCYQa5M3nPiPEiNmSFXjHftvhhpKkUjaOkNQ8POkL2We1Th8KhNW8u8HcMlylFIzvPdkfnoal9UlBoRXbi+6rtiAYIFK9Iw/XR1hgmGyHWBMKBLJKveHUG5WxO1+idkI/an/v+hH+PIukg4vorxoQ9vI+oex6CG3V7lKDuan9/mlcGW3Pfu2L9mO00+Hb0e/e3t2okLX+7ctJXUz2vBGpPYrp47GQFhIZWU3WI66VfAP3ckEQHmP4CYvojNRjUF90u/7zGEArqf2XfJkoUXIgBBun8cwlLsRXFSvtVhH21Ks3lFIpHma794+JNWHefOUuIQbShZwQleFJ6BG4qOFGpmNslBl7UVzKgZ/wdyHLf1Q4MugbPVaXmAjL/rg8Z7YY1X0iZeVdrbi4jcgTR8TlIFfpuVfNV2/ewrhDOgveOYbUkJkaXO2YwOfJiy8KL+lEHb4xO8m/S34BdMWnuQ2zc/l5sY4GbpngwxUz3AvxLoNyQ0N1uXG63KyoetikqOBOZ7vZ+e0h3BZhN65VSTRJk73
-  - KOMETA_SECRET_TRAKT_ACCESS_TOKEN: AgCDvNLLDgcWkyS2cev9U6aaxJte4fC9OOAXPaag3rLEtTl9VlKZWb9lOQcoz+bXeBUelvvbe010RypufvPtLA3GDNFd+C+wlJCjzIoqDbQf1HuJqPt5PIQnnr28ffB7GmuBWOHgRyuwluMzMruRCCfNXBlXRBOnKx2Sdf+bF/T/JQS/W1H3CRj0vhF3JbgszcFZE0MpLYhWSUHOOBaqQz2uw6VM3djfqj0MizJgOr7jFOVsfICvE7jq43gq+p99iNmA4uzz9hRCEdwAJQxobhN2wMMUM4n5RWtuZf4uhtApO7IKMUpIn8VJEOWR8LdkDiX4gocAQ4hzKokgvsofI7rRcj6dXeyOxVJmcMx/XI6TV+mQbSwqfwsdCjH7oQwyyUQtb1cMI/LPjmNq0NAQ+4GkegMjS0vwJEre1//4EAnalo1tsEdw5saO3Uefdr99RYWVbS4pwVuFgz7VHu4r/thdD9t1CsGNEl+W94NPI4LPAvJvmFmrQLMFPkyGlP8Lq4xqaaO7aQH+ulnhBnjppE41KT8oTd7t9MEdlWIGWCC+B48UW0o/WLsaho+7P6TgGE6zT59/yXJ4v7E59uQBI2KB8BQ7dk4tfS5lsJ4Mb/q03ps4IXUfdcuOzqdNlJUn4M+GB/m2UCTsH01YqS/euWT5j6FamFHQx4pOIyek/LUz55CrODGO0LzRJDG+mKRk6i+ANnE/iHXv7DKrzRpqaZAOfSOtd9axSSkMD3Du/K0Oha5VjSSc2NYzhVJIpDPYzYhhZGQkPiI4bViHRMymOMmA
-  - KOMETA_SECRET_TRAKT_REFRESH_TOKEN: AgCaYCqkMwGq86S0XvkWNDif8fJt8TT4gLzrvNaps+Dws2Z8FHunvLFqbeBvjnKZ/Pq1PTh/pG2wHorFx3L9pFKJH9nPsOx9s119NQPkgHzrqprmDhUckdCtWTC50VtWp7Oae3/U1X13Kj5mxb7j0t0dAsEVgC4l2L8GZrbd/lYpH/+6Sg2qlu8w+iTI/T4NdjN1+YA/Rludt2BkJ+shJM5J2PLAf5IbTUxJggzfsMidjiJkId+8KXHRCvPQaLzt9InRC/gsgEWSa1Ofe7/KcFqDfrJo9TWSzRFspz6cNh+bwFsDsHI13Q//77GLXhbaM3fpMMzXe71tR6AyB7tpqi1qj8GwUTB5gTNFihR7Q59an1ylsw1hX55jmX5zD7DkcRdf3n6VvYExQxGaFCc56ZAcIprQnyRwRZFqoV8QTVssSat9jp5QZhnASMRr4lqFB8LAsOVZ0L+TycxbAro5kj8yLTo2ghqBimweS06etO2PVWNjCYuOzdqFLkB3Zjv+rlJ4oJMwry+qngtZbtp4r9iyDHPcZoAPimNUcY3+Pw2l+t7T5cC3FfGYIR9rSXrtXaJ34k/k5YW3vRjLwpO2jtxjBDZBdTxp8MsbA9CnlcTUqqpD8iY0ogJqU0n8W/8U3w5Bf7RlgYhv7YozTg2CjKAYFbTEhvYveRxK3OXnigMjO5W6SRhh0PTgpn6orGk9KtDmCX40uz+efC9SgbsFU3avo0SEaczFssHqY+1R9fkrG7ZPBXU669Rly/dyA22sU5eb5lJp9C1zfdqW4YfxS/0t
+  - KOMETA_SECRET_MDBLIST_API_KEY: AgBY9emyPmk1MYKYEMgf9081WM4NYt3Mzf5p5knsXBCkmIN8e3oULQQ2HLFa6iXb/cqwMH72uNLwxvRzizP7tP2lNGAOZVa7Vf7DuvlQVlXegJMTNLIG1DdNW9AL9pvodDrr1Fk7qcYLh9iEJAOybldhAXKm7XgZN+nGytK/SIadu0jnhBfqtpvQGgVVhjRnCQyjqCJsvOdCuY+QQTL9TJVQd9KhkdJ1LoZydV8OMxYfh40djKRGZ2GGcl3qoflDLxcbxfHHZuPLlqflVGQwBBa4EeHyUAFL6mBrZQa/prXSth7ZiELCUswtQH8VT7eELbMKsjOlYmS/R0psiMeZJG72xGLfATlu5YPiZtRZENfBwrvOcijWKBZkXKUQa+MK3DXGu6Nczbi0yPwVxA1LLsdd5JQZnrnf/r5XxCKhmGcHSpamTgkbdu8LjIooz+aeSkCGJRnt1xOypEUcwcsRqv8e29AQrhFzIJFcj5MOHB1Brrg8Kxl5NncNLZtsFjMEI1FV9qCECU2lZSnrvfVAeePYTeEZ9pdYOxapmaeoTvHJ/L7XWDAOlb2ADMlKEELcGQ1LJuWF9r+Ll3HjZCcaIg0EmNafCrHDhapNDNINoWRg3AOocL9dnJCSpCbFVM4hIVul9/enuRlTDf5D/3KNsAUehlfdHySpau0zdIHbv4Myy8K5t1nG7GsxD64PYj23+qMEwJfiGi3JH9Twoi0yAj3tsXheRUEmzz9K
 
 configMaps:
   - name: config
@@ -28,16 +24,14 @@ configMaps:
         Filme:
           operations:
             delete_collections:
-              configured: false
-              managed: true
+              less: 1
+              ignore_empty_smart_collections: false
           collection_files:
             - file: /config/movies.yaml
-            - pmm: trakt
+            - default: tmdb
               template_variables:
                 language: de
-                use_collected: false
-                use_recommended: false
-                use_watched: false
+                use_top: false
                 visible_library_popular: true
                 visible_home_popular: true
                 visible_shared_popular: true
@@ -48,10 +42,6 @@ configMaps:
                 visible_library_top: true
                 visible_home_top: true
                 visible_shared_top: true
-            - pmm: flixpatrol
-              template_variables:
-                language: de
-                location: germany
             - pmm: seasonal
               template_variables:
                 language: de
@@ -79,47 +69,29 @@ configMaps:
               template_variables:
                 language: de
                 use_separator: false
-            - pmm: oscars
-              template_variables:
-                language: de
-                visible_library_popular: true
-                visible_home_popular: true
-                visible_shared_popular: true
-                data:
-                  starting: latest-3
-                  ending: latest
-            - pmm: oscars
+            - default: oscars
               template_variables:
                 language: de
                 use_year_collections: true
-                visible_library_popular: true
-                visible_home_popular: true
-                visible_shared_popular: true
+                data:
+                  starting: latest-3
+                  ending: latest
         Serien: {}
       settings:
         tvdb_language: de
-        # disable for plex
-        verify_ssl: false
       plex:
         url: https://plex:32400
         token: <<SECRET_PLEX_TOKEN>>
+        verify_ssl: false
         clean_bundles: true
         optimize: true
         empty_trash: true
-      trakt:
-        client_id: <<SECRET_TRAKT_CLIENT_ID>>
-        client_secret: <<SECRET_TRAKT_CLIENT_SECRET>>
-        authorization:
-          access_token: <<SECRET_TRAKT_ACCESS_TOKEN>>
-          token_type: Bearer
-          expires_in: 7889238
-          refresh_token: <<SECRET_TRAKT_REFRESH_TOKEN>>
-          scope: public
-          created_at: 1722187704
       tmdb:
         apikey: <<SECRET_TMDB_API_KEY>>
         language: de
         region: DE
+      mdblist:
+        apikey: <<SECRET_MDBLIST_API_KEY>>
 
   - name: config-series
     mountPath: /config
@@ -128,12 +100,16 @@ configMaps:
 
       templates:
         Movies_Best_of_Year:
-          trakt_list: https://trakt.tv/users/lish408/lists/rotten-tomatoes-best-of-<<key>>
+          tmdb_discover:
+            primary_release_year: "<<key>>"
+            sort_by: vote_average.desc
+            vote_count.gte: 200
+            limit: 150
           sort_title: 01_Best of <<key>>
           sync_mode: sync
-          summary: Rotten Tomatoes - Die besten Film von <<key>>
+          summary: Die bestbewerteten Filme von <<key>> auf TMDb.
           collection_order: release
-          collection_minimum: 3
+          minimum_items: 3
           delete_below_minimum: true
           visible_library: true
           visible_shared: false
@@ -145,7 +121,7 @@ configMaps:
           type: number
           sync: true
           data:
-            starting: 2014
+            starting: 2020
             ending: current_year-1
           title_format: 🍅 Das Beste von <<key_name>>
           template:
