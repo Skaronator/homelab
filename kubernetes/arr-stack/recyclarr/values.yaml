@@ -36,39 +36,96 @@ configMaps:
           base_url: http://radarr:7878
           api_key: !env_var RADARR_API_KEY
           delete_old_custom_formats: true
+          media_management:
+            propers_and_repacks: do_not_prefer
+          quality_profiles:
+            - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6 # [German] Remux + WEB 2160p
+              name: main
+              qualities:
+                # Keep the guide's 2160p upgrade cutoff above the HD fallback.
+                - name: Merged QPs
+                  qualities:
+                    - Remux-2160p
+                    - WEBDL-2160p
+                    - WEBRip-2160p
+                - name: HD Fallback
+                  qualities:
+                    - Bluray-1080p
+                    - WEBDL-1080p
+                    - WEBRip-1080p
+                    - Bluray-720p
+                    - WEBDL-720p
+                    - WEBRip-720p
+          custom_format_groups:
+            add:
+              - trash_id: 1616617ab3a14397a2b2321bcbda44d1 # DV Boost
+              - trash_id: b29413a7487478fe98228ce79e5689e4 # HDR10+ Boost
+              - trash_id: 7fc2751eef7e6bdc70b74136e5e35c76 # DV (w/o HDR fallback)
+              - trash_id: 47f0d69750de9e16855915fa73bb7b08 # SDR
+                select:
+                  - 25c12f78430a3a23413652cbd1d48d77 # SDR (no WEBDL)
+              - trash_id: f4f1474b963b24cf983455743aa9906c # Movie Versions
+                select:
+                  - 0f12c086e289cf966fa5948eac571f44 # Hybrid
+                  - 570bc9ebecd92723d2d21500f4be314c # Remaster
+                  - eca37840c13c6ef2dd0262b141a5482f # 4K Remaster
+                  - e0c07d59beb37348e975a930d5e50319 # Criterion Collection
+                  - 9d27d9d2181838f76dee150882bdc58c # Masters of Cinema
+                  - db9b4c4b53d312a3ca5f1378f6440fc9 # Vinegar Syndrome
+                  - 957d0f44b592285f26449575e8b1167e # Special Edition
+                  - eecf3a857724171f968a66cb5719e152 # IMAX
+                  - 9f6cbff8cfe4ebbc1bde14c7b7bec0de # IMAX Enhanced
           custom_formats:
             - trash_ids:
-                # HDR
-                - c53085ddbd027d9624b320627748612f # DV HDR10Plus
-                - e23edd2482476e595fb990b12e7c609c # DV HDR10
-                - 58d6a88f13e2db7f5059c41047876f00 # DV
-                - 55d53828b9d81cbe20b02efd00aa0efd # DV HLG
-                - a3e19f8f627608af0211acd02bf89735 # DV SDR
-                - b974a6cd08c1066250f1f177d7aa1225 # HDR10Plus
-                - dfb86d5941bc9075d6af23b09c2aeecd # HDR10
-                - e61e28db95d22bedcadf030b8f156d96 # HDR
-                - 2a4d9069cc1fe3242ff9bdaebed239bb # HDR (undefined)
-                - 08d6d8834ad9ec87b1dc7ec8148e7a1f # PQ
                 - 9364dd386c9b4a1100dde8264690add7 # HLG
-                # repacks
-                - e7718d7a3ce595f289bfee26adc178f5 # Repack/Proper
-                - ae43b294509409a6a13919dedd4764c4 # Repack2
+            - trash_ids:
+                - 86bc3115eb4e9873ac96904a4a68e19e # German
+              assign_scores_to:
+                - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6
+                  score: 10000
+            - trash_ids:
+                - f845be10da4f442654c13e1f2c3d6cd5 # German DL
+                - 6aad77771dabe9d3e9d7be86f310b867 # German DL (undefined)
+              assign_scores_to:
+                - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6
+                  score: 11000
+            - trash_ids:
+                - 4eadb75fb23d09dfc0a8e3f687e72287 # Not German or English
+                - ed38b889b31be83fda192888e2286d83 # BR-DISK
+                - b8cd450cbfa689c0259a01d9e29ba3d6 # 3D
+                - c465ccc73923871b3eb1802042331306 # Line/Mic Dubbed
+                - 90a6f9a284dff5103f6346090e6280c8 # LQ
+                - e204b80c87be9497a8a6eaff48f72905 # LQ (Release Title)
+                - 263943bc5d99550c68aad0c4278ba1c7 # German LQ
+                - a826ee9e46607bc61795c85a6f2b1279 # German LQ (release title)
+                - 03c430f326f10a27a9739b8bc83c30e4 # German Microsized
+                - 0a3f082873eb454bde444150b70253cc # Extras
+                - cae4ca30163749b891686f95532519bd # AV1
+                - bfd8eb01832d646a0a89c4deb46f8564 # Upscaled
+                - ae9b7c9ebde1f3bd336a8cbd1ec4c5e5 # No-RlsGroup
+                - 7357cf5161efbf8c4d5d0c30b4815ee2 # Obfuscated
+                - 5c44f52a8714fdd79bb4d98e2673be1f # Retags
+              assign_scores_to:
+                - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6
+                  score: -35000
+            - trash_ids:
+                - e6886871085226c3da1830830146846c # Generated Dynamic HDR
+                - dc98083864ea246d05a42df0d05f81cc # x265 (HD)
+                - b6832f586342ef70d9c128d40c07b872 # Bad Dual Groups
+                - f537cf427b64c38c8e36298f657e4828 # Scene
+              assign_scores_to:
+                - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6
+                  score: 0
       sonarr:
         series:
           base_url: http://sonarr:8989
           api_key: !env_var SONARR_API_KEY
           custom_formats:
             - trash_ids:
-                - 2b239ed870daba8126a53bd5dc8dc1c8 # DV HDR10Plus
-                - 7878c33f1963fefb3d6c8657d46c2f0a # DV HDR10
-                - 6d0d8de7b57e35518ac0308b0ddf404e # DV
-                - 1f733af03141f068a540eec352589a89 # DV HLG
-                - 27954b0a80aab882522a88a4d9eae1cd # DV SDR
-                - a3d82cbef5039f8d295478d28a887159 # HDR10Plus
-                - 3497799d29a085e2ac2df9d468413c94 # HDR10
-                - 3e2c4e748b64a1a1118e0ea3f4cf6875 # HDR
-                - bb019e1cd00f304f80971c965de064dc # HDR (undefined)
-                - 2a7e3be05d3861d6df7171ec74cad727 # PQ
+                # HDR
+                - 505d871304820ba7106b693be6fe4a9e # HDR
+                - 7c3a61a9c6cb04f52f1544be6d44a026 # DV Boost
+                - 0c4b99df9206d2cfac3c05ab897dd62a # HDR10+ Boost
                 - 17e889ce13117940092308f48b48b45b # HLG
                 # repacks
                 - ec8fa7296b64e8cd390a1600981f3923 # Repack/Proper
