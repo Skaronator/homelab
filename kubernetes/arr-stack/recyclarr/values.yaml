@@ -36,6 +36,8 @@ configMaps:
           base_url: http://radarr:7878
           api_key: !env_var RADARR_API_KEY
           delete_old_custom_formats: true
+          quality_definition:
+            type: movie
           media_management:
             propers_and_repacks: do_not_prefer
           quality_profiles:
