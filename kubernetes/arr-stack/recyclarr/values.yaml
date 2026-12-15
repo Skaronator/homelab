@@ -126,17 +126,99 @@ configMaps:
         series:
           base_url: http://sonarr:8989
           api_key: !env_var SONARR_API_KEY
+          delete_old_custom_formats: true
+          quality_definition:
+            type: series
+          media_management:
+            propers_and_repacks: do_not_prefer
+          quality_profiles:
+            - trash_id: 08cececf1840290f6fd490b7d79e8642 # [German] UHD Remux + WEB
+              name: main
+              min_format_score: 10000
+              reset_unmatched_scores:
+                enabled: true
+              upgrade:
+                allowed: true
+                until_quality: Bluray-2160p Remux
+                until_score: 35000
+              qualities: &sonarr_remux_qualities
+                - name: Bluray-2160p Remux
+                - name: WEB 2160p
+                  qualities:
+                    - WEBDL-2160p
+                    - WEBRip-2160p
+                - name: HD Fallback
+                  qualities:
+                    - Bluray-1080p
+                    - WEBDL-1080p
+                    - WEBRip-1080p
+                    - Bluray-720p
+                    - WEBDL-720p
+                    - WEBRip-720p
+            - trash_id: 76a5053bdb2d1e4a8f16a69a37d46c12 # Remux + WEB 2160p
+              name: english
+              reset_unmatched_scores:
+                enabled: true
+              qualities: *sonarr_remux_qualities
+          custom_format_groups:
+            add:
+              - trash_id: e9a1944a254e6f8a9da63083f7ae15cb # Audio Formats
+                assign_scores_to:
+                  - trash_id: 76a5053bdb2d1e4a8f16a69a37d46c12 # english
+              - trash_id: e0b2774083df4265f25c9e5bc6c80940 # DV Boost
+              - trash_id: 7d366c213e5c23a052b157356fac1921 # HDR10+ Boost
+              - trash_id: d776a1ea912a117d66d83b880ff2055d # DV (w/o HDR fallback)
+              - trash_id: e1053c0ef622df3749fa43c22865663a # SDR
+                select:
+                  - 83304f261cf516bb208c18c54c0adf97 # SDR (no WEBDL)
           custom_formats:
             - trash_ids:
-                # HDR
-                - 505d871304820ba7106b693be6fe4a9e # HDR
-                - 7c3a61a9c6cb04f52f1544be6d44a026 # DV Boost
-                - 0c4b99df9206d2cfac3c05ab897dd62a # HDR10+ Boost
                 - 17e889ce13117940092308f48b48b45b # HLG
-                # repacks
-                - ec8fa7296b64e8cd390a1600981f3923 # Repack/Proper
-                - eb3d5cc0a2be0db205fb823640db6a3c # Repack v2
-                - 44e7c4de10ae50265753082e5dc76047 # Repack v2
+            - trash_ids:
+                - 9965a052eb87b0d10313b1cea89eb451 # Remux Tier 01
+                - 8a1d0c3d7497e741736761a1da866a2e # Remux Tier 02
+              assign_scores_to:
+                - trash_id: 08cececf1840290f6fd490b7d79e8642
+            - trash_ids:
+                - 3a4127d8aa781b44120d907f2cd62627 # Hybrid
+                - b735f09d3c025cbb7d75a5d38325b73b # Remaster
+              assign_scores_to:
+                - trash_id: 08cececf1840290f6fd490b7d79e8642
+                - trash_id: 76a5053bdb2d1e4a8f16a69a37d46c12
+            - trash_ids:
+                - 85c61753df5da1fb2aab6f2a47426b09 # BR-DISK
+                - 9c11cd3f07101cdba90a2d81cf0e56b4 # LQ
+                - e2315f990da2e2cbfc9fa5b7a6fcfe48 # LQ (Release Title)
+                - fbcb31d8dabd2a319072b84fc0b7249c # Extras
+                - 15a05bc7c1a36e2b57fd628f8977e2fc # AV1
+                - 23297a736ca77c0fc8e70f8edd7ee56c # Upscaled
+                - 82d40da2bc6923f41e14394075dd4b03 # No-RlsGroup
+                - e1a997ddb54e3ecbfe06341ad323c458 # Obfuscated
+                - 06d66ab109d4d2eddb2794d21526d140 # Retags
+              assign_scores_to:
+                - trash_id: 08cececf1840290f6fd490b7d79e8642
+                  score: -35000
+                - trash_id: 76a5053bdb2d1e4a8f16a69a37d46c12
+                  score: -35000
+            - trash_ids:
+                - a6a6c33d057406aaad978a6902823c35 # German LQ
+                - d80c9f7cd2aad50271f1bd4e53125778 # German LQ (release title)
+                - 237eda4ef550a97da2c9d87b437e500b # German Microsized
+              assign_scores_to:
+                - trash_id: 08cececf1840290f6fd490b7d79e8642
+                  score: -35000
+            - trash_ids:
+                - 47435ece6b99a0b477caf360e79ba0bb # x265 (HD)
+                - 32b367365729d530ca1c124a0b180c64 # Bad Dual Groups
+                - 1b3994c551cbb92a2c781af061f4ab44 # Scene
+              assign_scores_to:
+                - trash_id: 08cececf1840290f6fd490b7d79e8642
+                  score: 0
+            - trash_ids:
+                - 69aa1e159f97d860440b04cd6d590c4f # Language: Not English
+              assign_scores_to:
+                - trash_id: 76a5053bdb2d1e4a8f16a69a37d46c12
+                  score: -35000
   - name: settings
     mountPath: /config
     subPath: settings.yml
