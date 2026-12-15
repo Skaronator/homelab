@@ -41,11 +41,14 @@ configMaps:
           quality_profiles:
             - trash_id: 79faa9943cef2f510b997b1f2a9f3ea6 # [German] Remux + WEB 2160p
               name: main
+              upgrade:
+                allowed: true
+                until_quality: Remux-2160p
+                until_score: 35000
               qualities:
-                # Keep the guide's 2160p upgrade cutoff above the HD fallback.
-                - name: Merged QPs
+                - name: Remux-2160p
+                - name: WEB 2160p
                   qualities:
-                    - Remux-2160p
                     - WEBDL-2160p
                     - WEBRip-2160p
                 - name: HD Fallback
