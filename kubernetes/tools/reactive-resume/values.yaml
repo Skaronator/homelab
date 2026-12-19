@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/reactive-resume/reactive-resume"
-  tag: "v6.1.2@sha256:ffc7537f113a2283de72d5d8f5f6a108b918d68bf647a27b620ebcd55a0167ba"
+  tag: "v6.1.3@sha256:70a8d99ae3180c737d5745b65d620bdeb5e25aa08da8cfb7800d87bc8a8d2ce1"
 
 ports:
   - name: main
