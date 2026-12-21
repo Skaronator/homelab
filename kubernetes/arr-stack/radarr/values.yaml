@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/radarr"
-  tag: "7.0.3.10918-r8@sha256:662a5d0f16a0e9a10f2e1646bb6eaf0faa6ba180ed3adf9852da2f029507176c"
+  tag: "7.1.2.11103@sha256:811957e7253d3e18182a3a55a9192bc86665a3bacb39e91a5edcd79e2b169de5"
 
 ports:
   - name: main
