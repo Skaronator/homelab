@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/maziggy/bambuddy"
-  tag: "daily@sha256:5a4ec45fa182421edf57baee37260f447e71c0253b353d6c69c09f4fca7528e9"
+  tag: "daily@sha256:3343e02e95026071b61df55d02d3126d40a12e847e982372c744cda0c4f16750"
 
 hostPaths:
   - name: data
