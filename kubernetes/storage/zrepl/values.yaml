@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/tuxcrate/zrepl"
-  tag: "0.7.0-r30@sha256:12758413e98e67d31470cf483f8e8d5b74f374c42c5d8c955182fc1c64bd13c4"
+  tag: "0.7.0-r31@sha256:5dfa1491163729df1289035e966c46f9eddf6691acf9d2226843e4f006fab256"
 
 # Delegate snapshot and destroy permissions to host UID 1000 for the selected datasets.
 securityContext:
