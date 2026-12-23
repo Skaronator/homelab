@@ -16,7 +16,7 @@ provider:
   webhook:
     image:
       repository: ghcr.io/muhlba91/external-dns-provider-adguard
-      tag: v11.2.2@sha256:1468dcbb2f5c180493791ffa8a539ac6de747798110ac7be67850c227102512d
+      tag: v12.0.0@sha256:bac4dd17a118b61b9ef81823be7bf3c66410f9de66f96a80b3a600a4f799b79c
     env:
       - name: ADGUARD_URL
         value: http://192.168.0.2
