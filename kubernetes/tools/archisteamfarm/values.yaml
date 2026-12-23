@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/justarchinet/archisteamfarm"
-  tag: "7.0.1.5@sha256:bf486279f8b04a2df9d968d446c9dcdeccf40883fa2e5b438f32c397ac665730"
+  tag: "7.0.1.6@sha256:a7379ef2c473e5d2c2cf464ee9d4337bd6a82db5fef96e84386a413aceea4c9b"
 
 hostPaths:
   - name: config
