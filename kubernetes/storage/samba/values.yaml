@@ -1,6 +1,6 @@
 image:
   repository: "ghcr.io/crazy-max/samba"
-  tag: "4.23.8@sha256:b37f7af97c773eddb593537f64da6389e5ee6695bcecf44f3ba1a8a6bcf34125"
+  tag: "4.23.15@sha256:d66989d317fcff49f28f8d88427db186fbe38162bb2ca2e08aba4ee125767801"
 
 ports:
   - name: main
