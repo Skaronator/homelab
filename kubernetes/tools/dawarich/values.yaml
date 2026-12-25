@@ -1,6 +1,6 @@
 image:
   repository: "freikin/dawarich"
-  tag: "1.26.1@sha256:a954e5b3a8a47dfe5ddc28cce8a840ae02cdd16ceda399ec0ad26366bfb6d737"
+  tag: "1.26.2@sha256:f9415476500c12605c3d0cd619d50feb652896fa9430917d4c08a17ad410732f"
 
 hostPaths:
   - name: public
