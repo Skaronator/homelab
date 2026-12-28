@@ -1,6 +1,6 @@
 image:
   repository: "fireflyiii/core"
-  tag: "version-6.7.23@sha256:7dcdf25e2cbed5370c4e42ddd641835f04e30fd11818befc88a3831b08214613"
+  tag: "version-6.7.24@sha256:872d7a85ec354a008f386806865b89614ec3b9fb06563374be42f3c7ff12bd0c"
 
 hostPaths:
   - name: data
