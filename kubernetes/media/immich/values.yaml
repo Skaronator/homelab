@@ -6,6 +6,9 @@ hostPaths:
   - name: data
     hostPath: /srv/nvme/container-data/immich-data
     containerPath: /data
+  - name: cache
+    hostPath: /srv/nvme/scrap-data/immich-cache
+    containerPath: /cache
 
 ports:
   - name: main
